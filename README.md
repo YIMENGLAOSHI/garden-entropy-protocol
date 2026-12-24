@@ -2,8 +2,8 @@
 
 
 > [!NOTE]
-> **📌 仓库状态** · 🟢 活跃 · `Python` · 最近推送 2026-12-10 · 22 次提交 · **千界花园 H1 系**
-> 🏠 [账户主页](https://github.com/yimeng2026) ｜ 🗂 [全目录 garden-index](https://github.com/yimeng2026/garden-index) ｜ 📜 [运营登记 garden-registry](https://github.com/yimeng2026/garden-registry)
+> **📌 仓库状态** · 🟢 活跃 · `Python` · 最近推送 2026-12-25 · 提交历史见 [commits](https://github.com/YIMENGLAOSHI/garden-entropy-protocol/commits/main) · **千界花园 H1 系**
+> 🏠 [账户主页](https://github.com/YIMENGLAOSHI) ｜ 🗂 [全目录 garden-index](https://github.com/YIMENGLAOSHI/garden-index) ｜ 📜 [运营登记 garden-registry](https://github.com/YIMENGLAOSHI/garden-registry)
 
 把「不一致当资源」制度化为**公开评估协议**：对忆阻器熵源（NbO₂ 莫特振荡、Ag:SiO₂ 随机延迟）与 PUF 的随机性/稳定性/可提取熵给出判据模板与复算工具；**本仓不做测量，测量由合作方执行**。
 
@@ -49,7 +49,7 @@ python3 tools/min_entropy.py --bits /tmp/bits.txt
 
 | 项目 | 关系 |
 |---|---|
-| [garden-vo2](https://github.com/yimeng2026/garden-vo2) | 莫特材料同族 |
-| [garden-qsafe-edge](https://github.com/yimeng2026/garden-qsafe-edge) | QRNG 上游判据 |
+| [garden-vo2](https://github.com/YIMENGLAOSHI/garden-vo2) | 莫特材料同族 |
+| [garden-qsafe-edge](https://github.com/YIMENGLAOSHI/garden-qsafe-edge) | QRNG 上游判据 |
 
-**完整目录**：[garden-index](https://github.com/yimeng2026/garden-index)
+**完整目录**：[garden-index](https://github.com/YIMENGLAOSHI/garden-index)
